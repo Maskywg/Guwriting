@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寫作歷程 - 顧蕙倩</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 1s ease-out',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        /* 自定義滾動條樣式 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9; /* bg-slate-100 */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #64748b; /* bg-slate-500 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; /* bg-slate-600 */
+        }
+
+        /* 隱藏滾動條 */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Header Section (頁首區塊) -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 rounded-b-xl">
+        <div class="container mx-auto px-4 py-4 md:flex md:justify-between md:items-center">
+            <div class="flex items-center justify-between">
+                <a href="#" class="text-2xl font-bold text-blue-700">
+                    顧蕙倩的寫作歷程
+                </a>
+                <button id="menu-button" class="md:hidden text-slate-500 hover:text-slate-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <nav id="mobile-menu" class="hidden flex-col space-y-4 mt-4 md:hidden">
+                <a href="#about" class="block text-slate-600 hover:text-blue-700 transition-colors">關於我</a>
+                <a href="#portfolio" class="block text-slate-600 hover:text-blue-700 transition-colors">寫作作品</a>
+                <a href="#contact" class="block text-slate-600 hover:text-blue-700 transition-colors">聯絡方式</a>
+            </nav>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#about" class="text-slate-600 hover:text-blue-700 transition-colors font-medium">關於我</a>
+                <a href="#portfolio" class="text-slate-600 hover:text-blue-700 transition-colors font-medium">寫作作品</a>
+                <a href="#contact" class="text-slate-600 hover:text-blue-700 transition-colors font-medium">聯絡方式</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (主視覺區塊) -->
+    <section class="relative bg-white py-20 px-4 overflow-hidden rounded-b-3xl shadow-lg">
+        <div class="container mx-auto text-center relative z-10 animate-fade-in-up">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-4">
+                探索我的創作世界
+            </h1>
+            <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
+                歡迎來到我的寫作歷程網頁，這裡記錄了我的創作點滴、靈感來源與每一次的成長。
+            </p>
+            <a href="#portfolio" class="inline-block bg-gradient-to-r from-blue-500 to-blue-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                開始探索
+            </a>
+        </div>
+        <!-- Decorative Shapes -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute w-64 h-64 bg-blue-100 rounded-full blur-3xl opacity-50 top-10 left-10 transform -rotate-45"></div>
+            <div class="absolute w-80 h-80 bg-slate-200 rounded-full blur-3xl opacity-40 bottom-10 right-10 transform rotate-12"></div>
+        </div>
+    </section>
+
+    <!-- About Section (關於作者區塊) -->
+    <section id="about" class="py-20 px-4 animate-fade-in-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 text-slate-900">關於我的寫作</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center bg-white rounded-3xl p-8 shadow-xl">
+                <div class="md:order-2">
+                    <img src="https://placehold.co/600x400/1e40af/ffffff?text=關於我" alt="作者照片" class="rounded-2xl shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="md:order-1 text-center md:text-left">
+                    <p class="text-lg text-slate-600 mb-4 leading-relaxed">
+                        我是一位熱愛文字的創作者。我的寫作風格多變，從短篇小說、散文到詩歌，我享受透過文字捕捉生活中的每一個瞬間。我的作品深受旅行見聞與日常觀察的啟發，旨在傳達情感的細膩與世界的廣闊。
+                    </p>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        這個網頁不僅是我的作品集，也是我記錄成長與分享靈感的空間。我希望在這裡，你能感受到文字的力量與溫度。期待我的故事能與你的心靈產生共鳴。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (作品集區塊) -->
+    <section id="portfolio" class="bg-slate-100 py-20 px-4 animate-fade-in-up">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 text-slate-900">我的寫作作品</h2>
+            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+                <!-- Article 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/600x400/374151/ffffff?text=時間的迴廊" alt="作品一圖片" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">作品一：時間的迴廊</h3>
+                        <p class="text-slate-600 text-sm mb-4 leading-normal">
+                            這是一篇散文，探討時間流逝與記憶之間的關係。我嘗試用詩意的語言描繪對過往的思念，捕捉每一個轉瞬即逝的感動。
+                        </p>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline flex items-center">
+                            閱讀更多
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/600x400/374151/ffffff?text=夏日午後的夢" alt="作品二圖片" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">作品二：夏日午後的夢</h3>
+                        <p class="text-slate-600 text-sm mb-4 leading-normal">
+                            這是一個短篇小說，講述了一個發生在夏日、充滿奇幻色彩的夢境故事。主角在夢中探索了一個神秘的世界，並從中獲得了人生的啟示。
+                        </p>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline flex items-center">
+                            閱讀更多
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/600x400/374151/ffffff?text=寂靜之聲" alt="作品三圖片" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-blue-700">作品三：寂靜之聲</h3>
+                        <p class="text-slate-600 text-sm mb-4 leading-normal">
+                            這是一首現代詩，透過描寫生活中的細微之處，傳達出內心的平靜與力量。詩句之間充滿了對大自然的敬畏與對生命的思考。
+                        </p>
+                        <a href="#" class="text-blue-600 font-semibold hover:underline flex items-center">
+                            閱讀更多
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (聯絡方式區塊) -->
+    <section id="contact" class="bg-white py-20 px-4 animate-fade-in-up">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-4 text-slate-900">聯絡我</h2>
+            <p class="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
+                如果你對我的作品有任何想法或合作邀約，歡迎隨時與我聯繫！
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6">
+                <a href="mailto:your.email@example.com" class="bg-blue-100 text-blue-700 font-semibold py-3 px-6 rounded-full shadow-md hover:bg-blue-200 transition-colors flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    your.email@example.com
+                </a>
+                <a href="#" class="bg-blue-100 text-blue-700 font-semibold py-3 px-6 rounded-full shadow-md hover:bg-blue-200 transition-colors flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                    前往我的部落格
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (頁腳) -->
+    <footer class="bg-slate-800 text-white py-8 px-4 rounded-t-3xl shadow-inner">
+        <div class="container mx-auto text-center text-sm">
+            <p>&copy; 2025 顧蕙倩. 版權所有。</p>
+            <p class="mt-2 text-slate-400">設計靈感來自文字與生活。</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button (回到頂部按鈕) -->
+    <button id="scrollToTopBtn" class="fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg opacity-0 transition-opacity duration-300 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script>
+        // -------------------------
+        // JavaScript for UI functionality
+        // -------------------------
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                // Prevent default action and scroll only for valid section links
+                if (href && href.length > 1) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Scroll to Top Button functionality
+        const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+        window.addEventListener('scroll', () => {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollToTopBtn.style.opacity = "1";
+            } else {
+                scrollToTopBtn.style.opacity = "0";
+            }
+        });
+        scrollToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile menu toggle functionality
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+    </script>
+</body>
+</html>
